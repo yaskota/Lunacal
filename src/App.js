@@ -1,25 +1,18 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import Tabs from "./components/Tabs/Tabs";
+import Gallery from "./components/Gallery/Gallery";
 
-function App() {
+export default function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="flex min-h-screen p-6">
+      {/* Left side (empty but responsive) */}
+      <div className="hidden lg:block lg:w-1/2"></div>
+
+      {/* Right side */}
+      <div className="w-full lg:w-1/2 flex flex-col gap-8">
+        <Tabs />
+        <Gallery />
+      </div>
     </div>
   );
 }
-
-export default App;
